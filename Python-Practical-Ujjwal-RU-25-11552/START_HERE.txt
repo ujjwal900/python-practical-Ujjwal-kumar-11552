@@ -1,0 +1,11 @@
+START HERE - VS CODE
+
+1. Extract this ZIP.
+2. Open VS Code.
+3. Choose File > Open Folder.
+4. Select the extracted Python-Practical-Ujjwal-RU-25-11552 folder.
+5. Open any Unit folder and run a .py file with the Run Python File button.
+6. For Unit 5, install packages in the VS Code terminal:
+   python -m pip install -r requirements.txt
+
+This package contains 10 Python programs (2 per unit). Run all programs and verify their outputs. Unit 4 and Unit 5 create supporting output files when executed.
